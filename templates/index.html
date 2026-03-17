@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Сервис синхронизации 1С → AD / FreeIPA</h1>
+
+<div class="status">
+    <p><strong>Режим:</strong> <span id="mode">{{ mode }}</span></p>
+    <p><strong>Максимальный размер пачки:</strong> {{ max_batch }}</p>
+</div>
+
+<div class="demo-controls">
+    <h2>Демо-режим</h2>
+    <button id="generateDemoBtn">Сгенерировать тестовых сотрудников (50)</button>
+    <button id="clearDemoBtn">Очистить демо-данные</button>
+    <button id="refreshDataBtn">Обновить список</button>
+</div>
+
+<div class="data-table">
+    <h2>Текущие демо-данные</h2>
+    <table id="employeeTable">
+        <thead>
+            <tr>
+                <th>Таб. номер</th>
+                <th>ФИО</th>
+                <th>Подразделение</th>
+                <th>Должность</th>
+                <th>Логин</th>
+                <th>Последняя синхр. AD</th>
+                <th>Последняя синхр. IPA</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+</div>
+
+<div class="send-panel">
+    <h2>Отправить тестовую пачку</h2>
+    <p>Выберите количество сотрудников для отправки (не более {{ max_batch }}):</p>
+    <input type="number" id="batchSize" min="1" max="{{ max_batch }}" value="10">
+    <button id="sendBatchBtn">Отправить</button>
+    <div id="sendResult"></div>
+</div>
+{% endblock %}

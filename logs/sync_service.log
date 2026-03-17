@@ -1,0 +1,88 @@
+2026-03-18 01:41:17,327 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.173:5000
+2026-03-18 01:41:17,327 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-18 01:41:17,329 - werkzeug - INFO -  * Restarting with stat
+2026-03-18 01:41:18,201 - werkzeug - WARNING -  * Debugger is active!
+2026-03-18 01:41:18,207 - werkzeug - INFO -  * Debugger PIN: 572-746-671
+2026-03-18 01:41:22,975 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:22] "GET / HTTP/1.1" 200 -
+2026-03-18 01:41:23,074 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:23] "GET /static/style.css HTTP/1.1" 200 -
+2026-03-18 01:41:23,076 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:23] "GET /static/script.js HTTP/1.1" 200 -
+2026-03-18 01:41:23,110 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:23] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:41:23,194 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-18 01:41:37,143 - __main__ - INFO - Сгенерировано 50 тестовых сотрудников
+2026-03-18 01:41:37,143 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:37] "POST /api/generate_demo HTTP/1.1" 200 -
+2026-03-18 01:41:38,734 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:38] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:41:49,781 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:49] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:41:49,786 - __main__ - INFO - Получена пачка из 50 сотрудников
+2026-03-18 01:41:49,787 - demo_sync - INFO - Демо AD: обработано 50 записей
+2026-03-18 01:41:49,789 - demo_sync - INFO - Демо FreeIPA: обработано 50 записей
+2026-03-18 01:41:49,790 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:49] "POST /api/sync HTTP/1.1" 200 -
+2026-03-18 01:41:49,796 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:49] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:41:55,792 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:55] "GET /logs HTTP/1.1" 200 -
+2026-03-18 01:41:55,834 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-18 01:41:55,839 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:55] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-03-18 01:41:55,852 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:55] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:41:55,853 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:55] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:41:57,094 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:57] "GET / HTTP/1.1" 200 -
+2026-03-18 01:41:57,128 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-18 01:41:57,131 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:57] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-03-18 01:41:57,140 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:57] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:41:57,773 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:57] "GET /logs HTTP/1.1" 200 -
+2026-03-18 01:41:57,803 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-18 01:41:57,808 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:57] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-03-18 01:41:57,818 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:57] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:41:57,821 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:41:57] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:02,610 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:02] "GET / HTTP/1.1" 200 -
+2026-03-18 01:42:02,645 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-18 01:42:02,651 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:02] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-03-18 01:42:02,658 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:02] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:42:03,632 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:03] "GET /logs HTTP/1.1" 200 -
+2026-03-18 01:42:03,665 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-18 01:42:03,668 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:03] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-03-18 01:42:03,676 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:03] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:42:03,677 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:03] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:09,194 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:09] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:14,194 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:14] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:19,185 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:19] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:24,184 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:24] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:29,181 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:29] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:34,186 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:34] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:39,190 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:39] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:44,179 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:44] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:49,187 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:49] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:54,188 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:54] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:42:59,183 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:42:59] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:43:04,184 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:04] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:43:24,128 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.173:5000
+2026-03-18 01:43:24,128 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-18 01:43:24,129 - werkzeug - INFO -  * Restarting with stat
+2026-03-18 01:43:24,999 - werkzeug - WARNING -  * Debugger is active!
+2026-03-18 01:43:25,004 - werkzeug - INFO -  * Debugger PIN: 572-746-671
+2026-03-18 01:43:26,389 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:26] "GET / HTTP/1.1" 200 -
+2026-03-18 01:43:26,480 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-18 01:43:26,481 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:26] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-03-18 01:43:26,511 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:26] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:43:35,304 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:35] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:43:35,310 - __main__ - INFO - Получена пачка из 50 сотрудников
+2026-03-18 01:43:35,311 - demo_sync - INFO - Демо AD: обработано 50 записей
+2026-03-18 01:43:35,313 - demo_sync - INFO - Демо FreeIPA: обработано 50 записей
+2026-03-18 01:43:35,314 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:35] "POST /api/sync HTTP/1.1" 200 -
+2026-03-18 01:43:35,319 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:35] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:43:39,179 - __main__ - INFO - Демо-данные очищены
+2026-03-18 01:43:39,179 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:39] "POST /api/clear_demo HTTP/1.1" 200 -
+2026-03-18 01:43:40,237 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:40] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:43:42,057 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:42] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:43:44,571 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:44] "GET /logs HTTP/1.1" 200 -
+2026-03-18 01:43:44,605 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-18 01:43:44,612 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:44] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-03-18 01:43:44,622 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:44] "GET /api/logs HTTP/1.1" 200 -
+2026-03-18 01:43:44,625 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:44] "GET /api/demo_data HTTP/1.1" 200 -
+2026-03-18 01:43:45,572 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:45] "GET / HTTP/1.1" 200 -
+2026-03-18 01:43:45,605 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-18 01:43:45,607 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:45] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-03-18 01:43:45,621 - werkzeug - INFO - 127.0.0.1 - - [18/Mar/2026 01:43:45] "GET /api/demo_data HTTP/1.1" 200 -
